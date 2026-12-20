@@ -1,0 +1,9 @@
+# LINGO AI backend dependencies
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.12.5
+python-dotenv==1.0.1
+httpx==0.28.1
+PyJWT==2.10.1
+python-multipart==0.0.32
+pytest==8.3.4

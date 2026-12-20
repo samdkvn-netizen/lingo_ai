@@ -1,0 +1,33 @@
+name: lingo_ai
+description: LINGO AI — English speaking practice for Vietnamese adults (A1-A2). MVP v1.0.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Local-first storage (vocabulary, SRS state, local post-call reports).
+  # Kept as explicit deps for Stage 06; repository layer abstracts them.
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  # AI call backend client + JWT auth (Supabase-compatible)
+  http: ^1.2.0
+  # Offline zero-cost English pronunciation via device TTS
+  flutter_tts: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/vocab_en_a1_a2_beta_300.json
+    - content/vocab_en_a1_a2_sample_30.json
+    - assets/images/characters/
+    - assets/images/mini_boss/

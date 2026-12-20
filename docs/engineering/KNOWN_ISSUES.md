@@ -1,0 +1,6 @@
+# LINGO AI — Known Issues & Environment Constraints
+
+1. **Flutter CLI execution in sandbox**: Running `flutter test` via PowerShell returns `Access is denied`. Static analysis (`flutter_dart-mcp-server: analyze_files`) works and is run after every Flutter milestone. All Dart test suites must additionally be executed locally with `cd mobile; flutter test`.
+2. **Missing `backend/.env` credentials**: No live `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `STT_API_KEY` (Groq), `LLM_API_KEY` (Gemini), or `TTS_API_KEY` are present in the workspace. Live external API calls (Mốc 3A) and live Supabase seeding cannot be executed without user-provided secrets; all adapters are verified via mocked HTTP unit tests.
+3. **Offline `.ttf` Font Assets (`Be Vietnam Pro` & `Noto Sans Mono`)**: No `.ttf` files currently exist in `mobile/assets/fonts/` and outbound internet is restricted in sandbox. Typography tokens in `LingoTheme` are wired to `'Be Vietnam Pro'` / `'Noto Sans Mono'` with clean system fallbacks (`Roboto` / `monospace`); dropping the `.ttf` files into `mobile/assets/fonts/` and uncommenting the `fonts:` block in `pubspec.yaml` activates the exact bundled fonts immediately.
+4. **Physical Redmi 13C Device**: Not attached to this sandbox session; Mốc 3B device verification will be documented as pending physical device run (never simulated).

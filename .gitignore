@@ -1,0 +1,36 @@
+# LINGO AI — Root .gitignore (Flutter + FastAPI + Supabase)
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+env.*.json
+!env.*.example.json
+*.jks
+*.keystore
+key.properties
+
+# Logs, temporary & debug artifacts
+output.txt
+*.log
+*.tmp
+*.bak
+*.orig
+tmp/
+.deep-copilot/logs/
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Flutter / Android / IDE
+build/
+.dart_tool/
+.idea/
+.DS_Store
+Thumbs.db
